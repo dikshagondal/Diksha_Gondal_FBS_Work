@@ -1,0 +1,34 @@
+class Time:
+    def __init__(self, hr, min, sec):
+        self.hr = hr
+        self.min = min
+        self.sec = sec
+
+    def getHr(self):
+        return self.hr
+    def setHr(self, nHr):
+        self.hr = nHr
+
+    def getMin(self):
+        return self.min
+    def setMin(self, nMin):
+        self.min = nMin
+
+    def getSec(self):
+        return self.sec
+    def setSec(self, nSec):
+        self.sec = nSec
+
+    def __str__(self):
+        return f'{self.hr} : {self.min} : {self.sec}'
+
+    def __sub__ (self, other):
+        
+        thr = self.hr - other.hr
+        tmin = self.min - other.min
+        tsec = self.sec - other.sec
+        return Time(thr, tmin, tsec)
+
+t1 = Time(19, 33, 57)
+t2 = Time(6, 7, 6)     
+print(t1 - t2)     
